@@ -1,0 +1,24 @@
+:root {
+  --brand: #047857;
+  --brand-contrast: #ffffff;
+  --page: #f3f7f5;
+  --surface: #ffffff;
+  --text: #0b1f18;
+  --muted: #56706a;
+  --line: #d5e3dd;
+  --sidebar: #0b1f18;
+  --sidebar-text: #cfe5dc;
+  --radius: 0;
+  --font: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+}
+
+.dark {
+  color-scheme: dark;
+  --brand: #34d399;
+  --brand-contrast: #06281d;
+  --page: #07130f;
+  --surface: #0d1f19;
+  --text: #e6f4ee;
+  --muted: #8fb0a4;
+  --line: #1d3a30;
+}

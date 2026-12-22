@@ -1,0 +1,14 @@
+/* Default design tokens. Overlays replace this file with their own palette. */
+:root {
+  --brand: #475569;
+  --brand-contrast: #ffffff;
+  --page: #f8fafc;
+  --surface: #ffffff;
+  --text: #0f172a;
+  --muted: #64748b;
+  --line: #e2e8f0;
+  --sidebar: #ffffff;
+  --sidebar-text: #334155;
+  --radius: 0.5rem;
+  --font: system-ui, sans-serif;
+}

@@ -1,0 +1,17 @@
+node_modules
+.pnpm-store/
+dist
+.temp-*
+coverage
+*.log
+*.tsbuildinfo
+.DS_Store
+
+# Environment files stay local, only the examples are committed
+.env
+.env.*
+!.env.example
+
+.idea
+.vscode/*
+!.vscode/extensions.json

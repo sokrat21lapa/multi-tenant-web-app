@@ -1,0 +1,8 @@
+/* Keeps core's defaults and changes only what differs. */
+@import '@core/assets/theme.css';
+
+:root {
+  --brand: #2563eb;
+  --page: #f5f8ff;
+  --line: #dbe4f5;
+}

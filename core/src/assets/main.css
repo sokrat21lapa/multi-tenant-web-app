@@ -1,0 +1,35 @@
+@import 'tailwindcss';
+
+/* Where Tailwind looks for class names: this source tree, plus the original core files. */
+@source '../';
+@source '../../../core/src';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Maps the tokens from theme.css to utilities such as bg-brand, text-muted and rounded-card.
+   Components only use these, which is what makes a re-brand a one-file change. */
+@theme inline {
+  --color-brand: var(--brand);
+  --color-brand-contrast: var(--brand-contrast);
+  --color-page: var(--page);
+  --color-surface: var(--surface);
+  --color-text: var(--text);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-text: var(--sidebar-text);
+  --radius-card: var(--radius);
+  --font-sans: var(--font);
+}
+
+@layer base {
+  body {
+    @apply bg-page text-text antialiased;
+  }
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-brand;
+  }
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+}

@@ -1,0 +1,13 @@
+:root {
+  --brand: #c2410c;
+  --brand-contrast: #ffffff;
+  --page: #fffaf5;
+  --surface: #ffffff;
+  --text: #431407;
+  --muted: #8a5a44;
+  --line: #f3dfd0;
+  --sidebar: #fff1e6;
+  --sidebar-text: #7c2d12;
+  --radius: 1rem;
+  --font: Georgia, 'Times New Roman', serif;
+}
